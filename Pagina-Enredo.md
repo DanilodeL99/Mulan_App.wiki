@@ -1,8 +1,7 @@
 ## Página Enredo
  
 ### Imagens do Protótipo da Página
-`image`
-> *Substitua pela captura de tela do Enredo*
+<img width="300" height="400" alt="Image" src="https://github.com/user-attachments/assets/5229c64e-48f7-4a95-9ee2-46f8df3c80f1" />
  
 ### Descrição
 Essa página possui a finalidade de apresentar o enredo completo do filme, além de mostrar os personagens principais da trama por meio de um **carrossel de imagens**, no estilo de sites de apresentação de personagens de jogos gacha (como Nikke: Goddess of Victory e Girls' Frontline 2).
