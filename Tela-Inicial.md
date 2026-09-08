@@ -7,7 +7,7 @@ Protótipo de aplicativo em Flutter com a finalidade de apresentar o filme Mulan
 ## 🏠 Visão Geral (tela inicial)
  
 ### Imagens do Protótipo da Página
-![alt](Downloads/inicio.png)
+<img width="300" height="400" alt="Image" src="https://github.com/user-attachments/assets/93aa9f14-c349-4152-96e8-9a73c2c05db5" />
  
 ### Resumo
 Mulan (1998) conta a história de uma jovem chinesa que, para salvar seu pai idoso de ser convocado ao exército imperial, se disfarça de homem e se alista secretamente para lutar contra os invasores Huns. Acompanhada pelo dragão Mushu, ela precisa provar seu valor como soldado sem revelar sua verdadeira identidade, tornando-se peça fundamental na defesa da China.
