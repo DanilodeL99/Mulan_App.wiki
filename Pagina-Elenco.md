@@ -1,5 +1,3 @@
-## 🎭 Página Elenco
- 
 ### Imagens do Protótipo da Página
 <img width="300" height="400" alt="Image" src="https://github.com/user-attachments/assets/80ad96d9-c20d-4fe5-ae41-8c1e1fe7521f" />
  
