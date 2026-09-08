@@ -11,4 +11,4 @@ Aqui você encontra a descrição de cada página do app, os widgets utilizados 
 - [[Pagina Enredo]] — enredo completo e carrossel de personagens
 - [[Pagina Elenco]] — elenco de dublagem original
 - [[Página Curiosidades]] — curiosidades sobre a produção do filme
-- [[Página Estatisticas]] — nota geral, aprovação e opiniões de quem assistiu
+- [[Página Estatísticas]] — nota geral, aprovação e opiniões de quem assistiu
