@@ -1,5 +1,3 @@
-## Página Enredo
- 
 ### Imagens do Protótipo da Página
 <img width="300" height="400" alt="Image" src="https://github.com/user-attachments/assets/5229c64e-48f7-4a95-9ee2-46f8df3c80f1" />
  
