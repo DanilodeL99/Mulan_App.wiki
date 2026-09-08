@@ -1,8 +1,7 @@
 ## 🎭 Página Elenco
  
 ### Imagens do Protótipo da Página
-`image`
-> *Substitua pela captura de tela do Elenco*
+<img width="300" height="400" alt="Image" src="https://github.com/user-attachments/assets/80ad96d9-c20d-4fe5-ae41-8c1e1fe7521f" />
  
 ### Descrição
 Essa página possui a finalidade de mostrar quais foram os dubladores responsáveis por dar voz aos personagens do filme na versão original.
