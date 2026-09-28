@@ -7,7 +7,6 @@ Aqui você encontra a descrição de cada página do app, os widgets utilizados 
 
 ## Páginas
  
-- [Sobre o Filme](#-sobre-o-filme)
 - [Visão Geral do Aplicativo](#-visão-geral-do-aplicativo)
 - [Página Visão Geral](#-página-visão-geral-tela-inicial)
 - [Página Enredo](#-página-enredo)
@@ -16,6 +15,4 @@ Aqui você encontra a descrição de cada página do app, os widgets utilizados 
 - [Página Estatísticas](#-página-estatísticas)
 - [Rodapé de Navegação](#-rodapé-de-navegação)
 - [Como os JSON funcionam](#-como-os-json-funcionam)
-- [Imagens do Aplicativo](#-imagens-do-aplicativo)
-- [Organização do Projeto](#-organização-do-projeto)
-- [Como rodar](#-como-rodar)
+
