@@ -1,6 +1,6 @@
 ## Tela de Estatísticas
  
-### Imagens do Protótipo da Página
+### Imagem do Protótipo da Página
 
 > <img width="400" height="480" alt="Image" src="https://github.com/user-attachments/assets/0f483ea3-46cf-4176-b749-375cd886d9f9" />
  
