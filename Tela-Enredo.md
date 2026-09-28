@@ -1,6 +1,6 @@
 ## Tela do Enredo
  
-### Imagens do Protótipo da Página
+### Imagem do Protótipo da Página
 > <img width="396" height="556" alt="Image" src="https://github.com/user-attachments/assets/d0c72a9f-a5d6-4601-bea9-403a48e521a0" />
  
 ### Descrição
