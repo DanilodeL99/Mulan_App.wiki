@@ -1,6 +1,6 @@
 ## Tela do Elenco
  
-### Imagens do Protótipo da Página
+### Imagem do Protótipo da Página
 
 > <img width="400" height="500" alt="Image" src="https://github.com/user-attachments/assets/dee483f6-cf66-4e80-9e57-c60e5692c5ba" />
  
