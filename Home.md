@@ -7,12 +7,12 @@ Aqui você encontra a descrição de cada página do app, os widgets utilizados 
 
 ## Páginas
  
-- [Visão Geral do Aplicativo](#-visão-geral-do-aplicativo)
-- [Página Visão Geral](#-página-visão-geral-tela-inicial)
-- [Página Enredo](#-página-enredo)
-- [Página Elenco](#-página-elenco)
-- [Página Curiosidades](#-página-curiosidades)
-- [Página Estatísticas](#-página-estatísticas)
-- [Rodapé de Navegação](#-rodapé-de-navegação)
-- [Como os JSON funcionam](#-como-os-json-funcionam)
+- [Visão Geral do Aplicativo](./Visão-Geral-do-Aplicativo)
+- [Página Visão Geral](./Página-Visão-Geral)
+- [Página Enredo](./Página-Enredo)
+- [Página Elenco](./Página-Elenco)
+- [Página Curiosidades](./Página-Curiosidades)
+- [Página Estatísticas](./Página-Estatísticas)
+- [Rodapé de Navegação](./Rodapé-de-Navegação)
+- [Como os JSON funcionam](./Como-os-JSON-funcionam)
 
